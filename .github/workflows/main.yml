@@ -2,7 +2,8 @@ name: Reel diário
 
 on:
   schedule:
-    - cron: "0 20 * * *"   # 19h no horário de Brasília (UTC-3)
+    - cron: "0 14 * * *"
+    - cron: "0 18 * * *"  
   workflow_dispatch:        # botão "Run workflow" para rodar na hora
 
 permissions:
