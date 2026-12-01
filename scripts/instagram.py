@@ -13,8 +13,8 @@ GRAPH = "https://graph.facebook.com/v21.0"
 
 
 def publicar(video_url, legenda):
-    uid = os.environ["IG_USER_ID"]
-    token = os.environ["IG_ACCESS_TOKEN"]
+      uid = os.environ["IG_USER_ID"].strip()
+    token = os.environ["IG_ACCESS_TOKEN"].strip()
 
     r = requests.post(f"{GRAPH}/{uid}/media", data={
         "media_type": "REELS",
