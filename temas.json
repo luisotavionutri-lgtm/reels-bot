@@ -1,0 +1,59 @@
+[
+  {
+    "titulo": "Stack do sono para quem dorme mal",
+    "busca_video": "dark bedroom night sleep",
+    "itens": [
+      {"nome": "Magnésio Glicinato", "dose": "300-400mg noite", "nota": "Relaxa o sistema nervoso e melhora a qualidade do sono"},
+      {"nome": "L-Teanina", "dose": "200mg noite", "nota": "Desacelera a mente acelerada sem dar ressaca"},
+      {"nome": "Glicina", "dose": "3g noite", "nota": "Baixa a temperatura corporal e aprofunda o sono"},
+      {"nome": "Ashwagandha KSM-66", "dose": "600mg/dia", "nota": "Reduz o cortisol que te acorda de madrugada"}
+    ],
+    "legenda": "Você dorme 7 horas e acorda destruído? O problema não é quantidade, é qualidade.\n\nSalva esse stack e mostra pra quem vive cansado."
+  },
+  {
+    "titulo": "Stack de foco para quem trabalha 12h por dia",
+    "busca_video": "businessman working laptop night office",
+    "itens": [
+      {"nome": "Cafeína", "dose": "100-200mg manhã", "nota": "Sempre junto da L-teanina para cortar o pico de ansiedade"},
+      {"nome": "L-Teanina", "dose": "200mg manhã", "nota": "Foco limpo, sem tremedeira e sem crash à tarde"},
+      {"nome": "Creatina", "dose": "5g/dia", "nota": "Não é só músculo: melhora energia cerebral sob privação de sono"},
+      {"nome": "Ômega-3", "dose": "2g EPA+DHA", "nota": "Base estrutural do cérebro, com refeição"},
+      {"nome": "Rhodiola Rosea", "dose": "200-400mg manhã", "nota": "Reduz a fadiga mental em dias de pressão"}
+    ],
+    "legenda": "Seu cérebro também tem limite de combustível.\n\nSalva esse stack para os dias de reunião em sequência."
+  },
+  {
+    "titulo": "Stack de testosterona natural depois dos 40",
+    "busca_video": "man lifting weights dark gym",
+    "itens": [
+      {"nome": "Vitamina D3", "dose": "2.000-4.000 UI/dia", "nota": "Com gordura na refeição, ajuste pelo exame de sangue"},
+      {"nome": "Zinco Bisglicinato", "dose": "15-30mg noite", "nota": "Matéria-prima da produção hormonal"},
+      {"nome": "Magnésio", "dose": "300-400mg noite", "nota": "Aumenta a testosterona livre disponível"},
+      {"nome": "Boro", "dose": "6-10mg/dia", "nota": "Reduz a SHBG, que prende sua testosterona"},
+      {"nome": "Ashwagandha KSM-66", "dose": "600mg/dia", "nota": "Menos cortisol, mais espaço para a testosterona"}
+    ],
+    "legenda": "Depois dos 40 a testosterona cai, mas a maior parte da queda é estilo de vida, não idade.\n\nSalva e compartilha com aquele amigo que vive sem energia."
+  },
+  {
+    "titulo": "Stack do coração para o executivo",
+    "busca_video": "man running sunrise city",
+    "itens": [
+      {"nome": "Ômega-3", "dose": "2-3g EPA+DHA", "nota": "Reduz triglicerídeos e inflamação vascular"},
+      {"nome": "Psyllium", "dose": "5-10g/dia", "nota": "Fibra que ajuda a baixar o LDL, com bastante água"},
+      {"nome": "Coenzima Q10", "dose": "100-200mg/dia", "nota": "Energia do músculo cardíaco, essencial se usa estatina"},
+      {"nome": "Vitamina K2 MK-7", "dose": "100-200mcg/dia", "nota": "Leva o cálcio para o osso e tira da artéria"}
+    ],
+    "legenda": "Infarto não avisa. Exame de rotina e prevenção, sim.\n\nSalva esse stack e marca quem precisa ver."
+  },
+  {
+    "titulo": "Stack anti-estresse para quem vive no limite",
+    "busca_video": "calm man breathing dark moody",
+    "itens": [
+      {"nome": "Ashwagandha KSM-66", "dose": "600mg/dia", "nota": "Adaptógeno com mais evidência para baixar cortisol"},
+      {"nome": "Fosfatidilserina", "dose": "300-400mg/dia", "nota": "Amortece o pico de cortisol do estresse"},
+      {"nome": "Magnésio Glicinato", "dose": "300-400mg noite", "nota": "Estresse drena magnésio, e a falta dele piora o estresse"},
+      {"nome": "L-Teanina", "dose": "200mg 2x/dia", "nota": "Calma sem sonolência no meio do expediente"}
+    ],
+    "legenda": "Estresse crônico rouba músculo, sono e libido.\n\nSalva esse stack para a próxima semana pesada."
+  }
+]
