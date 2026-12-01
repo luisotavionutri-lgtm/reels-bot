@@ -2,7 +2,7 @@ name: Reel diário
 
 on:
   schedule:
-    - cron: "0 22 * * *"   # 19h no horário de Brasília (UTC-3)
+    - cron: "0 20 * * *"   # 19h no horário de Brasília (UTC-3)
   workflow_dispatch:        # botão "Run workflow" para rodar na hora
 
 permissions:
@@ -36,7 +36,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="reel-$(date +%Y%m%d-%H%M)"
-          gh release create "$TAG" out/reel.mp4 --title "$TAG" --notes-file out/legenda.txt
+          gh release create "$TAG" out/reel.mp4 out/legenda.txt --title "$TAG" --notes-file out/legenda.txt
           echo "url=https://github.com/${{ github.repository }}/releases/download/$TAG/reel.mp4" >> "$GITHUB_OUTPUT"
 
       - name: Publicar no Instagram
