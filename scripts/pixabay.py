@@ -24,7 +24,7 @@ def melhor_arquivo(hit):
 
 def buscar(termo, saida):
     params = {
-        "key": os.environ["PIXABAY_API_KEY"],
+        "key": os.environ["PIXABAY_API_KEY"].strip(),
         "q": termo[:100],
         "safesearch": "true",
         "per_page": 50,
