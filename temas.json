@@ -3,10 +3,26 @@
     "titulo": "Stack do sono para quem dorme mal",
     "busca_video": "dark bedroom night sleep",
     "itens": [
-      {"nome": "Magnésio Glicinato", "dose": "300-400mg noite", "nota": "Relaxa o sistema nervoso e melhora a qualidade do sono"},
-      {"nome": "L-Teanina", "dose": "200mg noite", "nota": "Desacelera a mente acelerada sem dar ressaca"},
-      {"nome": "Glicina", "dose": "3g noite", "nota": "Baixa a temperatura corporal e aprofunda o sono"},
-      {"nome": "Ashwagandha KSM-66", "dose": "600mg/dia", "nota": "Reduz o cortisol que te acorda de madrugada"}
+      {
+        "nome": "Magnésio Glicinato",
+        "dose": "300-400mg noite",
+        "nota": "Relaxa o sistema nervoso e melhora a qualidade do sono"
+      },
+      {
+        "nome": "L-Teanina",
+        "dose": "200mg noite",
+        "nota": "Desacelera a mente acelerada sem dar ressaca"
+      },
+      {
+        "nome": "Glicina",
+        "dose": "3g noite",
+        "nota": "Baixa a temperatura corporal e aprofunda o sono"
+      },
+      {
+        "nome": "Ashwagandha KSM-66",
+        "dose": "600mg/dia",
+        "nota": "Reduz o cortisol que te acorda de madrugada"
+      }
     ],
     "legenda": "Você dorme 7 horas e acorda destruído? O problema não é quantidade, é qualidade.\n\nSalva esse stack e mostra pra quem vive cansado."
   },
@@ -14,11 +30,31 @@
     "titulo": "Stack de foco para quem trabalha 12h por dia",
     "busca_video": "businessman working laptop night office",
     "itens": [
-      {"nome": "Cafeína", "dose": "100-200mg manhã", "nota": "Sempre junto da L-teanina para cortar o pico de ansiedade"},
-      {"nome": "L-Teanina", "dose": "200mg manhã", "nota": "Foco limpo, sem tremedeira e sem crash à tarde"},
-      {"nome": "Creatina", "dose": "5g/dia", "nota": "Não é só músculo: melhora energia cerebral sob privação de sono"},
-      {"nome": "Ômega-3", "dose": "2g EPA+DHA", "nota": "Base estrutural do cérebro, com refeição"},
-      {"nome": "Rhodiola Rosea", "dose": "200-400mg manhã", "nota": "Reduz a fadiga mental em dias de pressão"}
+      {
+        "nome": "Cafeína",
+        "dose": "100-200mg manhã",
+        "nota": "Sempre junto da L-teanina para cortar o pico de ansiedade"
+      },
+      {
+        "nome": "L-Teanina",
+        "dose": "200mg manhã",
+        "nota": "Foco limpo, sem tremedeira e sem crash à tarde"
+      },
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "Não é só músculo: melhora energia cerebral sob privação de sono"
+      },
+      {
+        "nome": "Ômega-3",
+        "dose": "2g EPA+DHA",
+        "nota": "Base estrutural do cérebro, com refeição"
+      },
+      {
+        "nome": "Rhodiola Rosea",
+        "dose": "200-400mg manhã",
+        "nota": "Reduz a fadiga mental em dias de pressão"
+      }
     ],
     "legenda": "Seu cérebro também tem limite de combustível.\n\nSalva esse stack para os dias de reunião em sequência."
   },
@@ -26,11 +62,31 @@
     "titulo": "Stack de testosterona natural depois dos 40",
     "busca_video": "man lifting weights dark gym",
     "itens": [
-      {"nome": "Vitamina D3", "dose": "2.000-4.000 UI/dia", "nota": "Com gordura na refeição, ajuste pelo exame de sangue"},
-      {"nome": "Zinco Bisglicinato", "dose": "15-30mg noite", "nota": "Matéria-prima da produção hormonal"},
-      {"nome": "Magnésio", "dose": "300-400mg noite", "nota": "Aumenta a testosterona livre disponível"},
-      {"nome": "Boro", "dose": "6-10mg/dia", "nota": "Reduz a SHBG, que prende sua testosterona"},
-      {"nome": "Ashwagandha KSM-66", "dose": "600mg/dia", "nota": "Menos cortisol, mais espaço para a testosterona"}
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000-4.000 UI/dia",
+        "nota": "Com gordura na refeição, ajuste pelo exame de sangue"
+      },
+      {
+        "nome": "Zinco Bisglicinato",
+        "dose": "15-30mg noite",
+        "nota": "Matéria-prima da produção hormonal"
+      },
+      {
+        "nome": "Magnésio",
+        "dose": "300-400mg noite",
+        "nota": "Aumenta a testosterona livre disponível"
+      },
+      {
+        "nome": "Boro",
+        "dose": "6-10mg/dia",
+        "nota": "Reduz a SHBG, que prende sua testosterona"
+      },
+      {
+        "nome": "Ashwagandha KSM-66",
+        "dose": "600mg/dia",
+        "nota": "Menos cortisol, mais espaço para a testosterona"
+      }
     ],
     "legenda": "Depois dos 40 a testosterona cai, mas a maior parte da queda é estilo de vida, não idade.\n\nSalva e compartilha com aquele amigo que vive sem energia."
   },
@@ -38,10 +94,26 @@
     "titulo": "Stack do coração para o executivo",
     "busca_video": "man running sunrise city",
     "itens": [
-      {"nome": "Ômega-3", "dose": "2-3g EPA+DHA", "nota": "Reduz triglicerídeos e inflamação vascular"},
-      {"nome": "Psyllium", "dose": "5-10g/dia", "nota": "Fibra que ajuda a baixar o LDL, com bastante água"},
-      {"nome": "Coenzima Q10", "dose": "100-200mg/dia", "nota": "Energia do músculo cardíaco, essencial se usa estatina"},
-      {"nome": "Vitamina K2 MK-7", "dose": "100-200mcg/dia", "nota": "Leva o cálcio para o osso e tira da artéria"}
+      {
+        "nome": "Ômega-3",
+        "dose": "2-3g EPA+DHA",
+        "nota": "Reduz triglicerídeos e inflamação vascular"
+      },
+      {
+        "nome": "Psyllium",
+        "dose": "5-10g/dia",
+        "nota": "Fibra que ajuda a baixar o LDL, com bastante água"
+      },
+      {
+        "nome": "Coenzima Q10",
+        "dose": "100-200mg/dia",
+        "nota": "Energia do músculo cardíaco, essencial se usa estatina"
+      },
+      {
+        "nome": "Vitamina K2 MK-7",
+        "dose": "100-200mcg/dia",
+        "nota": "Leva o cálcio para o osso e tira da artéria"
+      }
     ],
     "legenda": "Infarto não avisa. Exame de rotina e prevenção, sim.\n\nSalva esse stack e marca quem precisa ver."
   },
@@ -49,11 +121,702 @@
     "titulo": "Stack anti-estresse para quem vive no limite",
     "busca_video": "calm man breathing dark moody",
     "itens": [
-      {"nome": "Ashwagandha KSM-66", "dose": "600mg/dia", "nota": "Adaptógeno com mais evidência para baixar cortisol"},
-      {"nome": "Fosfatidilserina", "dose": "300-400mg/dia", "nota": "Amortece o pico de cortisol do estresse"},
-      {"nome": "Magnésio Glicinato", "dose": "300-400mg noite", "nota": "Estresse drena magnésio, e a falta dele piora o estresse"},
-      {"nome": "L-Teanina", "dose": "200mg 2x/dia", "nota": "Calma sem sonolência no meio do expediente"}
+      {
+        "nome": "Ashwagandha KSM-66",
+        "dose": "600mg/dia",
+        "nota": "Adaptógeno com mais evidência para baixar cortisol"
+      },
+      {
+        "nome": "Fosfatidilserina",
+        "dose": "300-400mg/dia",
+        "nota": "Amortece o pico de cortisol do estresse"
+      },
+      {
+        "nome": "Magnésio Glicinato",
+        "dose": "300-400mg noite",
+        "nota": "Estresse drena magnésio, e a falta dele piora o estresse"
+      },
+      {
+        "nome": "L-Teanina",
+        "dose": "200mg 2x/dia",
+        "nota": "Calma sem sonolência no meio do expediente"
+      }
     ],
     "legenda": "Estresse crônico rouba músculo, sono e libido.\n\nSalva esse stack para a próxima semana pesada."
+  },
+  {
+    "titulo": "Stack de energia sem depender do café",
+    "busca_video": "sunrise morning man coffee window",
+    "itens": [
+      {
+        "nome": "Coenzima Q10",
+        "dose": "100-200mg manhã",
+        "nota": "Combustível das mitocôndrias, cai depois dos 40"
+      },
+      {
+        "nome": "Vitamina B12 Metilada",
+        "dose": "1.000mcg manhã",
+        "nota": "Falta de B12 é cansaço que café nenhum resolve"
+      },
+      {
+        "nome": "Magnésio Malato",
+        "dose": "300mg manhã",
+        "nota": "Participa da produção de energia em cada célula"
+      },
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "Reserva rápida de energia para músculo e cérebro"
+      }
+    ],
+    "legenda": "Se você precisa de 4 cafés para funcionar, o problema não é falta de cafeína.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack para o intestino inchado",
+    "busca_video": "healthy food bowl dark kitchen",
+    "itens": [
+      {
+        "nome": "Psyllium",
+        "dose": "5g/dia",
+        "nota": "Fibra que regula o trânsito, sempre com bastante água"
+      },
+      {
+        "nome": "Probiótico Multicepas",
+        "dose": "10-20 bi UFC/dia",
+        "nota": "Repovoa a flora depois de anos de estresse e antibiótico"
+      },
+      {
+        "nome": "Gengibre",
+        "dose": "1g antes das refeições",
+        "nota": "Acelera o esvaziamento do estômago e reduz gases"
+      },
+      {
+        "nome": "L-Glutamina",
+        "dose": "5g/dia",
+        "nota": "Combustível das células da parede intestinal"
+      }
+    ],
+    "legenda": "Barriga estufada no fim do dia não é normal, é sinal.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack de imunidade para não parar",
+    "busca_video": "rain window city night",
+    "itens": [
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000-4.000 UI/dia",
+        "nota": "Com gordura na refeição, ajuste pelo exame"
+      },
+      {
+        "nome": "Vitamina C",
+        "dose": "500mg-1g/dia",
+        "nota": "Encurta a duração dos resfriados"
+      },
+      {
+        "nome": "Zinco Bisglicinato",
+        "dose": "15-25mg/dia",
+        "nota": "Essencial para as células de defesa"
+      },
+      {
+        "nome": "NAC",
+        "dose": "600mg/dia",
+        "nota": "Precursor da glutationa, o antioxidante mestre"
+      }
+    ],
+    "legenda": "Empresário não tem dia de folga para ficar doente.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack das articulações depois dos 40",
+    "busca_video": "man stretching knee gym",
+    "itens": [
+      {
+        "nome": "Colágeno UC-II",
+        "dose": "40mg/dia",
+        "nota": "Dose baixa, ação direta na cartilagem"
+      },
+      {
+        "nome": "Ômega-3",
+        "dose": "2g EPA+DHA",
+        "nota": "Reduz a inflamação nas articulações"
+      },
+      {
+        "nome": "Cúrcuma + Piperina",
+        "dose": "500-1.000mg/dia",
+        "nota": "Anti-inflamatório natural, a piperina aumenta a absorção"
+      },
+      {
+        "nome": "Glucosamina",
+        "dose": "1.500mg/dia",
+        "nota": "Matéria-prima da cartilagem, efeito em semanas"
+      }
+    ],
+    "legenda": "Joelho rangendo não é idade, é falta de cuidado.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack de hipertrofia depois dos 40",
+    "busca_video": "man lifting dumbbells dark gym",
+    "itens": [
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "O suplemento com mais evidência para ganhar força"
+      },
+      {
+        "nome": "Whey Protein",
+        "dose": "25-40g pós-treino",
+        "nota": "Depois dos 40 o músculo precisa de mais proteína por refeição"
+      },
+      {
+        "nome": "HMB",
+        "dose": "3g/dia",
+        "nota": "Protege o músculo da quebra em fases de estresse"
+      },
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000-4.000 UI/dia",
+        "nota": "Baixa vitamina D está ligada a menos força"
+      }
+    ],
+    "legenda": "Depois dos 40 dá para ganhar músculo, só que as regras mudam.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack de recuperação pós-treino",
+    "busca_video": "athlete resting after workout",
+    "itens": [
+      {
+        "nome": "Whey Protein",
+        "dose": "25-40g pós-treino",
+        "nota": "Inicia a reconstrução das fibras musculares"
+      },
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "Acelera a recuperação entre os treinos"
+      },
+      {
+        "nome": "Cereja Ácida",
+        "dose": "480mg/dia",
+        "nota": "Reduz a dor muscular tardia"
+      },
+      {
+        "nome": "Magnésio Glicinato",
+        "dose": "300-400mg noite",
+        "nota": "Relaxa a musculatura e melhora o sono de recuperação"
+      }
+    ],
+    "legenda": "Você cresce no descanso, não no treino.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack para controlar a glicemia",
+    "busca_video": "healthy meal plate dark table",
+    "itens": [
+      {
+        "nome": "Berberina",
+        "dose": "500mg 2-3x/dia",
+        "nota": "Com as refeições, melhora a sensibilidade à insulina"
+      },
+      {
+        "nome": "Ácido Alfa-Lipoico",
+        "dose": "300-600mg manhã",
+        "nota": "Ajuda a glicose a entrar na célula"
+      },
+      {
+        "nome": "Cromo Picolinato",
+        "dose": "200-400mcg/dia",
+        "nota": "Participa da sinalização da insulina"
+      },
+      {
+        "nome": "Psyllium",
+        "dose": "5g antes da refeição",
+        "nota": "Reduz o pico de glicose da refeição"
+      }
+    ],
+    "legenda": "Sono depois do almoço pode ser pico de glicose, não cansaço.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack para o fígado gorduroso",
+    "busca_video": "man walking park morning",
+    "itens": [
+      {
+        "nome": "Ômega-3",
+        "dose": "2-3g EPA+DHA",
+        "nota": "Reduz a gordura acumulada no fígado"
+      },
+      {
+        "nome": "Silimarina",
+        "dose": "140mg 2-3x/dia",
+        "nota": "Protege as células do fígado"
+      },
+      {
+        "nome": "Colina",
+        "dose": "500mg/dia",
+        "nota": "Sem ela o fígado não consegue exportar gordura"
+      },
+      {
+        "nome": "Psyllium",
+        "dose": "5-10g/dia",
+        "nota": "Melhora o perfil de gordura no sangue"
+      }
+    ],
+    "legenda": "Gordura no fígado não dói, até o dia em que vira problema sério.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack para a pressão arterial",
+    "busca_video": "calm ocean waves dark",
+    "itens": [
+      {
+        "nome": "Magnésio",
+        "dose": "300-400mg/dia",
+        "nota": "Relaxa a parede dos vasos"
+      },
+      {
+        "nome": "Coenzima Q10",
+        "dose": "100-200mg/dia",
+        "nota": "Melhora a função dos vasos sanguíneos"
+      },
+      {
+        "nome": "Alho Envelhecido",
+        "dose": "600-1.200mg/dia",
+        "nota": "Ajuda a reduzir a pressão de forma leve"
+      },
+      {
+        "nome": "Nitrato de Beterraba",
+        "dose": "400mg/dia",
+        "nota": "Aumenta o óxido nítrico, que dilata os vasos"
+      }
+    ],
+    "legenda": "Pressão alta é silenciosa. Medicação, se prescrita, nunca se suspende por conta própria.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack para o colesterol",
+    "busca_video": "man running city dawn",
+    "itens": [
+      {
+        "nome": "Psyllium",
+        "dose": "10g/dia",
+        "nota": "Fibra que sequestra colesterol no intestino"
+      },
+      {
+        "nome": "Fitoesteróis",
+        "dose": "2g/dia",
+        "nota": "Bloqueiam a absorção do colesterol da dieta"
+      },
+      {
+        "nome": "Ômega-3",
+        "dose": "2g EPA+DHA",
+        "nota": "Baixa triglicerídeos"
+      },
+      {
+        "nome": "Bergamota Cítrica",
+        "dose": "500-1.000mg/dia",
+        "nota": "Ajuda a melhorar LDL e HDL"
+      }
+    ],
+    "legenda": "Exame de colesterol alterado é recado, não sentença.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack do cérebro afiado",
+    "busca_video": "brain neurons abstract dark",
+    "itens": [
+      {
+        "nome": "Ômega-3 DHA",
+        "dose": "1g/dia",
+        "nota": "Componente estrutural dos neurônios"
+      },
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "Melhora a memória em dias de pouco sono"
+      },
+      {
+        "nome": "Lion's Mane",
+        "dose": "1-3g/dia",
+        "nota": "Cogumelo que estimula fatores de crescimento neural"
+      },
+      {
+        "nome": "Bacopa Monnieri",
+        "dose": "300mg/dia",
+        "nota": "Melhora a memória com uso contínuo"
+      }
+    ],
+    "legenda": "Seu cérebro é seu maior ativo. Trata ele como tal.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack para a ansiedade do dia a dia",
+    "busca_video": "man meditating dark room",
+    "itens": [
+      {
+        "nome": "L-Teanina",
+        "dose": "200mg 2x/dia",
+        "nota": "Calma sem sonolência"
+      },
+      {
+        "nome": "Magnésio Glicinato",
+        "dose": "300-400mg noite",
+        "nota": "Acalma o sistema nervoso"
+      },
+      {
+        "nome": "Ashwagandha KSM-66",
+        "dose": "600mg/dia",
+        "nota": "Reduz cortisol e ansiedade"
+      },
+      {
+        "nome": "Açafrão (Saffron)",
+        "dose": "30mg/dia",
+        "nota": "Melhora humor e ansiedade em estudos"
+      }
+    ],
+    "legenda": "Ansiedade constante cobra juros do seu corpo inteiro.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack da libido masculina",
+    "busca_video": "couple silhouette sunset",
+    "itens": [
+      {
+        "nome": "Maca Peruana",
+        "dose": "1,5-3g/dia",
+        "nota": "Melhora o desejo sexual sem mexer nos hormônios"
+      },
+      {
+        "nome": "Tongkat Ali",
+        "dose": "200-400mg/dia",
+        "nota": "Apoia a testosterona livre"
+      },
+      {
+        "nome": "Zinco",
+        "dose": "15-30mg/dia",
+        "nota": "Base da produção hormonal"
+      },
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000-4.000 UI/dia",
+        "nota": "Níveis baixos estão ligados a menos libido"
+      }
+    ],
+    "legenda": "Libido baixa aos 40 não é normal, é sinal de alerta.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack contra a queda de cabelo",
+    "busca_video": "man looking mirror bathroom",
+    "itens": [
+      {
+        "nome": "Saw Palmetto",
+        "dose": "320mg/dia",
+        "nota": "Reduz a ação do DHT no couro cabeludo"
+      },
+      {
+        "nome": "Zinco",
+        "dose": "15-25mg/dia",
+        "nota": "Deficiência acelera a queda"
+      },
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000 UI/dia",
+        "nota": "Participa do ciclo do folículo"
+      },
+      {
+        "nome": "Ômega-3",
+        "dose": "2g/dia",
+        "nota": "Melhora a densidade dos fios"
+      }
+    ],
+    "legenda": "Calvície tem tratamento. Quanto antes, melhor.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack da pele depois dos 40",
+    "busca_video": "man skincare face closeup",
+    "itens": [
+      {
+        "nome": "Colágeno Hidrolisado",
+        "dose": "10g/dia",
+        "nota": "Melhora a elasticidade da pele"
+      },
+      {
+        "nome": "Vitamina C",
+        "dose": "500mg/dia",
+        "nota": "Sem ela o corpo não fabrica colágeno"
+      },
+      {
+        "nome": "Ácido Hialurônico",
+        "dose": "120-240mg/dia",
+        "nota": "Hidratação de dentro para fora"
+      },
+      {
+        "nome": "Astaxantina",
+        "dose": "4-12mg/dia",
+        "nota": "Protege a pele do dano do sol"
+      }
+    ],
+    "legenda": "Aparência também é performance.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack para viagens e jet lag",
+    "busca_video": "airplane window clouds night",
+    "itens": [
+      {
+        "nome": "Melatonina",
+        "dose": "0,5-3mg",
+        "nota": "No horário de dormir do destino"
+      },
+      {
+        "nome": "Magnésio Glicinato",
+        "dose": "300-400mg noite",
+        "nota": "Ajuda a dormir em cama estranha"
+      },
+      {
+        "nome": "Eletrólitos",
+        "dose": "1 sachê no voo",
+        "nota": "Avião desidrata mais do que você imagina"
+      },
+      {
+        "nome": "Probiótico",
+        "dose": "1 dose/dia",
+        "nota": "Protege o intestino da comida diferente"
+      }
+    ],
+    "legenda": "Viagem a trabalho não precisa custar a sua semana inteira.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack de pré-treino natural",
+    "busca_video": "man gym intense workout dark",
+    "itens": [
+      {
+        "nome": "Cafeína",
+        "dose": "150-300mg",
+        "nota": "30 minutos antes do treino"
+      },
+      {
+        "nome": "Citrulina Malato",
+        "dose": "6-8g",
+        "nota": "Mais fluxo de sangue e menos fadiga"
+      },
+      {
+        "nome": "Beta-Alanina",
+        "dose": "3,2-6,4g/dia",
+        "nota": "Segura mais repetições, o formigamento é normal"
+      },
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "Mais força em séries pesadas"
+      }
+    ],
+    "legenda": "Pré-treino bom não precisa de rótulo neon.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack anti-inflamatório",
+    "busca_video": "fire embers dark",
+    "itens": [
+      {
+        "nome": "Ômega-3",
+        "dose": "2-3g EPA+DHA",
+        "nota": "O anti-inflamatório natural mais estudado"
+      },
+      {
+        "nome": "Cúrcuma + Piperina",
+        "dose": "500-1.000mg/dia",
+        "nota": "Reduz marcadores inflamatórios"
+      },
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000-4.000 UI/dia",
+        "nota": "Regula a resposta inflamatória"
+      },
+      {
+        "nome": "Gengibre",
+        "dose": "1-2g/dia",
+        "nota": "Reduz dores e inflamação"
+      }
+    ],
+    "legenda": "Inflamação silenciosa está por trás de quase toda doença crônica.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack dos ossos fortes",
+    "busca_video": "man hiking mountain trail",
+    "itens": [
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000-4.000 UI/dia",
+        "nota": "Sem ela o cálcio não é absorvido"
+      },
+      {
+        "nome": "Vitamina K2 MK-7",
+        "dose": "100-200mcg/dia",
+        "nota": "Leva o cálcio para o osso"
+      },
+      {
+        "nome": "Magnésio",
+        "dose": "300-400mg/dia",
+        "nota": "Faz parte da estrutura do osso"
+      },
+      {
+        "nome": "Cálcio",
+        "dose": "500mg/dia",
+        "nota": "Só se a dieta for pobre em cálcio"
+      }
+    ],
+    "legenda": "Osso fraco não aparece no espelho, aparece na fratura.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack contra a perda muscular depois dos 50",
+    "busca_video": "older man strength training",
+    "itens": [
+      {
+        "nome": "Whey Protein",
+        "dose": "30g/refeição",
+        "nota": "Depois dos 50 o músculo precisa de mais estímulo"
+      },
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "Preserva força e massa magra"
+      },
+      {
+        "nome": "Leucina",
+        "dose": "3g/refeição",
+        "nota": "O gatilho da síntese muscular"
+      },
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000-4.000 UI/dia",
+        "nota": "Ligada à força e ao equilíbrio"
+      }
+    ],
+    "legenda": "Músculo é o seu seguro de saúde para a velhice.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack para o intestino preso",
+    "busca_video": "glass of water morning light",
+    "itens": [
+      {
+        "nome": "Psyllium",
+        "dose": "5-10g/dia",
+        "nota": "Amolece e dá volume, com muita água"
+      },
+      {
+        "nome": "Magnésio Citrato",
+        "dose": "200-400mg noite",
+        "nota": "Puxa água para o intestino"
+      },
+      {
+        "nome": "Probiótico",
+        "dose": "10 bi UFC/dia",
+        "nota": "Melhora o trânsito intestinal"
+      },
+      {
+        "nome": "Água",
+        "dose": "35ml/kg/dia",
+        "nota": "Fibra sem água piora o problema"
+      }
+    ],
+    "legenda": "Intestino preso afeta humor, pele e energia.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack de foco sem cafeína",
+    "busca_video": "man reading book night lamp",
+    "itens": [
+      {
+        "nome": "L-Tirosina",
+        "dose": "500-2.000mg manhã",
+        "nota": "Matéria-prima da dopamina em dias de pressão"
+      },
+      {
+        "nome": "Bacopa Monnieri",
+        "dose": "300mg/dia",
+        "nota": "Foco e memória com uso contínuo"
+      },
+      {
+        "nome": "Ômega-3",
+        "dose": "2g EPA+DHA",
+        "nota": "Base estrutural do cérebro"
+      },
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "Energia cerebral extra"
+      }
+    ],
+    "legenda": "Nem todo mundo se dá bem com cafeína, e tudo bem.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack da próstata depois dos 40",
+    "busca_video": "man walking beach sunset",
+    "itens": [
+      {
+        "nome": "Saw Palmetto",
+        "dose": "320mg/dia",
+        "nota": "Alivia sintomas urinários"
+      },
+      {
+        "nome": "Licopeno",
+        "dose": "10-15mg/dia",
+        "nota": "Antioxidante que se concentra na próstata"
+      },
+      {
+        "nome": "Zinco",
+        "dose": "15-30mg/dia",
+        "nota": "A próstata tem a maior concentração de zinco do corpo"
+      },
+      {
+        "nome": "Beta-Sitosterol",
+        "dose": "60-130mg/dia",
+        "nota": "Melhora o fluxo urinário"
+      }
+    ],
+    "legenda": "Depois dos 40, exame de próstata é rotina, não tabu.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack dos olhos para quem vive na tela",
+    "busca_video": "man working computer screen dark",
+    "itens": [
+      {
+        "nome": "Luteína",
+        "dose": "10mg/dia",
+        "nota": "Filtra a luz azul na retina"
+      },
+      {
+        "nome": "Zeaxantina",
+        "dose": "2mg/dia",
+        "nota": "Parceira da luteína na mácula"
+      },
+      {
+        "nome": "Ômega-3",
+        "dose": "2g EPA+DHA",
+        "nota": "Reduz o olho seco"
+      },
+      {
+        "nome": "Astaxantina",
+        "dose": "6-12mg/dia",
+        "nota": "Reduz a fadiga visual"
+      }
+    ],
+    "legenda": "10 horas de tela por dia têm custo para os seus olhos.\n\nSalva esse stack e manda pra quem precisa."
+  },
+  {
+    "titulo": "Stack da longevidade",
+    "busca_video": "old tree forest light",
+    "itens": [
+      {
+        "nome": "Creatina",
+        "dose": "5g/dia",
+        "nota": "Protege músculo e cérebro com a idade"
+      },
+      {
+        "nome": "Ômega-3",
+        "dose": "2g EPA+DHA",
+        "nota": "Ligado a menor risco cardiovascular"
+      },
+      {
+        "nome": "Vitamina D3",
+        "dose": "2.000-4.000 UI/dia",
+        "nota": "A maioria dos brasileiros urbanos tem baixa"
+      },
+      {
+        "nome": "Magnésio",
+        "dose": "300-400mg/dia",
+        "nota": "Participa de mais de 300 reações do corpo"
+      }
+    ],
+    "legenda": "Viver mais não adianta se não for viver bem.\n\nSalva esse stack e manda pra quem precisa."
   }
 ]
