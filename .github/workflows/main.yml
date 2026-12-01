@@ -1,0 +1,54 @@
+name: Reel diário
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # 19h no horário de Brasília (UTC-3)
+  workflow_dispatch:        # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install pillow requests
+
+      - name: Próximo tema
+        run: python scripts/proximo.py out
+
+      - name: Buscar vídeo no Pixabay
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: python scripts/pixabay.py "$(cat out/termo.txt)" out/fundo.mp4
+
+      - name: Montar o Reel
+        run: python scripts/render.py out/fundo.mp4 out/tema.json out/reel.mp4
+
+      - name: Hospedar o vídeo (link público para o Instagram baixar)
+        id: hospedar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="reel-$(date +%Y%m%d-%H%M)"
+          gh release create "$TAG" out/reel.mp4 --title "$TAG" --notes-file out/legenda.txt
+          echo "url=https://github.com/${{ github.repository }}/releases/download/$TAG/reel.mp4" >> "$GITHUB_OUTPUT"
+
+      - name: Publicar no Instagram
+        if: ${{ vars.PUBLICAR == 'sim' }}
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python scripts/instagram.py "${{ steps.hospedar.outputs.url }}" out/legenda.txt
+
+      - name: Avançar a fila
+        run: |
+          git config user.name "reels-bot"
+          git config user.email "reels-bot@users.noreply.github.com"
+          git add estado.json
+          git commit -m "Tema publicado" && git push
