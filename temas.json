@@ -24,7 +24,8 @@
         "nota": "Reduz o cortisol que te acorda de madrugada"
       }
     ],
-    "legenda": "Você dorme 7 horas e acorda destruído? O problema não é quantidade, é qualidade.\n\nSalva esse stack e mostra pra quem vive cansado."
+    "legenda": "Você dorme 7 horas e acorda destruído? O problema não é quantidade, é qualidade.\n\nSalva esse stack e mostra pra quem vive cansado.",
+    "musica": "calma"
   },
   {
     "titulo": "Stack de foco para quem trabalha 12h por dia",
@@ -56,7 +57,8 @@
         "nota": "Reduz a fadiga mental em dias de pressão"
       }
     ],
-    "legenda": "Seu cérebro também tem limite de combustível.\n\nSalva esse stack para os dias de reunião em sequência."
+    "legenda": "Seu cérebro também tem limite de combustível.\n\nSalva esse stack para os dias de reunião em sequência.",
+    "musica": "foco"
   },
   {
     "titulo": "Stack de testosterona natural depois dos 40",
@@ -88,7 +90,8 @@
         "nota": "Menos cortisol, mais espaço para a testosterona"
       }
     ],
-    "legenda": "Depois dos 40 a testosterona cai, mas a maior parte da queda é estilo de vida, não idade.\n\nSalva e compartilha com aquele amigo que vive sem energia."
+    "legenda": "Depois dos 40 a testosterona cai, mas a maior parte da queda é estilo de vida, não idade.\n\nSalva e compartilha com aquele amigo que vive sem energia.",
+    "musica": "treino"
   },
   {
     "titulo": "Stack do coração para o executivo",
@@ -115,7 +118,8 @@
         "nota": "Leva o cálcio para o osso e tira da artéria"
       }
     ],
-    "legenda": "Infarto não avisa. Exame de rotina e prevenção, sim.\n\nSalva esse stack e marca quem precisa ver."
+    "legenda": "Infarto não avisa. Exame de rotina e prevenção, sim.\n\nSalva esse stack e marca quem precisa ver.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack anti-estresse para quem vive no limite",
@@ -142,7 +146,8 @@
         "nota": "Calma sem sonolência no meio do expediente"
       }
     ],
-    "legenda": "Estresse crônico rouba músculo, sono e libido.\n\nSalva esse stack para a próxima semana pesada."
+    "legenda": "Estresse crônico rouba músculo, sono e libido.\n\nSalva esse stack para a próxima semana pesada.",
+    "musica": "calma"
   },
   {
     "titulo": "Stack de energia sem depender do café",
@@ -169,7 +174,8 @@
         "nota": "Reserva rápida de energia para músculo e cérebro"
       }
     ],
-    "legenda": "Se você precisa de 4 cafés para funcionar, o problema não é falta de cafeína.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Se você precisa de 4 cafés para funcionar, o problema não é falta de cafeína.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack para o intestino inchado",
@@ -196,7 +202,8 @@
         "nota": "Combustível das células da parede intestinal"
       }
     ],
-    "legenda": "Barriga estufada no fim do dia não é normal, é sinal.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Barriga estufada no fim do dia não é normal, é sinal.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "calma"
   },
   {
     "titulo": "Stack de imunidade para não parar",
@@ -223,7 +230,8 @@
         "nota": "Precursor da glutationa, o antioxidante mestre"
       }
     ],
-    "legenda": "Empresário não tem dia de folga para ficar doente.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Empresário não tem dia de folga para ficar doente.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack das articulações depois dos 40",
@@ -250,7 +258,8 @@
         "nota": "Matéria-prima da cartilagem, efeito em semanas"
       }
     ],
-    "legenda": "Joelho rangendo não é idade, é falta de cuidado.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Joelho rangendo não é idade, é falta de cuidado.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack de hipertrofia depois dos 40",
@@ -277,7 +286,8 @@
         "nota": "Baixa vitamina D está ligada a menos força"
       }
     ],
-    "legenda": "Depois dos 40 dá para ganhar músculo, só que as regras mudam.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Depois dos 40 dá para ganhar músculo, só que as regras mudam.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "treino"
   },
   {
     "titulo": "Stack de recuperação pós-treino",
@@ -304,7 +314,8 @@
         "nota": "Relaxa a musculatura e melhora o sono de recuperação"
       }
     ],
-    "legenda": "Você cresce no descanso, não no treino.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Você cresce no descanso, não no treino.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "treino"
   },
   {
     "titulo": "Stack para controlar a glicemia",
@@ -331,7 +342,8 @@
         "nota": "Reduz o pico de glicose da refeição"
       }
     ],
-    "legenda": "Sono depois do almoço pode ser pico de glicose, não cansaço.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Sono depois do almoço pode ser pico de glicose, não cansaço.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack para o fígado gorduroso",
@@ -358,7 +370,8 @@
         "nota": "Melhora o perfil de gordura no sangue"
       }
     ],
-    "legenda": "Gordura no fígado não dói, até o dia em que vira problema sério.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Gordura no fígado não dói, até o dia em que vira problema sério.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack para a pressão arterial",
@@ -385,7 +398,8 @@
         "nota": "Aumenta o óxido nítrico, que dilata os vasos"
       }
     ],
-    "legenda": "Pressão alta é silenciosa. Medicação, se prescrita, nunca se suspende por conta própria.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Pressão alta é silenciosa. Medicação, se prescrita, nunca se suspende por conta própria.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack para o colesterol",
@@ -412,7 +426,8 @@
         "nota": "Ajuda a melhorar LDL e HDL"
       }
     ],
-    "legenda": "Exame de colesterol alterado é recado, não sentença.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Exame de colesterol alterado é recado, não sentença.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack do cérebro afiado",
@@ -439,7 +454,8 @@
         "nota": "Melhora a memória com uso contínuo"
       }
     ],
-    "legenda": "Seu cérebro é seu maior ativo. Trata ele como tal.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Seu cérebro é seu maior ativo. Trata ele como tal.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "foco"
   },
   {
     "titulo": "Stack para a ansiedade do dia a dia",
@@ -466,7 +482,8 @@
         "nota": "Melhora humor e ansiedade em estudos"
       }
     ],
-    "legenda": "Ansiedade constante cobra juros do seu corpo inteiro.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Ansiedade constante cobra juros do seu corpo inteiro.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "calma"
   },
   {
     "titulo": "Stack da libido masculina",
@@ -493,7 +510,8 @@
         "nota": "Níveis baixos estão ligados a menos libido"
       }
     ],
-    "legenda": "Libido baixa aos 40 não é normal, é sinal de alerta.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Libido baixa aos 40 não é normal, é sinal de alerta.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack contra a queda de cabelo",
@@ -520,7 +538,8 @@
         "nota": "Melhora a densidade dos fios"
       }
     ],
-    "legenda": "Calvície tem tratamento. Quanto antes, melhor.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Calvície tem tratamento. Quanto antes, melhor.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack da pele depois dos 40",
@@ -547,7 +566,8 @@
         "nota": "Protege a pele do dano do sol"
       }
     ],
-    "legenda": "Aparência também é performance.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Aparência também é performance.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack para viagens e jet lag",
@@ -574,7 +594,8 @@
         "nota": "Protege o intestino da comida diferente"
       }
     ],
-    "legenda": "Viagem a trabalho não precisa custar a sua semana inteira.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Viagem a trabalho não precisa custar a sua semana inteira.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "calma"
   },
   {
     "titulo": "Stack de pré-treino natural",
@@ -601,7 +622,8 @@
         "nota": "Mais força em séries pesadas"
       }
     ],
-    "legenda": "Pré-treino bom não precisa de rótulo neon.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Pré-treino bom não precisa de rótulo neon.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "treino"
   },
   {
     "titulo": "Stack anti-inflamatório",
@@ -628,7 +650,8 @@
         "nota": "Reduz dores e inflamação"
       }
     ],
-    "legenda": "Inflamação silenciosa está por trás de quase toda doença crônica.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Inflamação silenciosa está por trás de quase toda doença crônica.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack dos ossos fortes",
@@ -655,7 +678,8 @@
         "nota": "Só se a dieta for pobre em cálcio"
       }
     ],
-    "legenda": "Osso fraco não aparece no espelho, aparece na fratura.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Osso fraco não aparece no espelho, aparece na fratura.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack contra a perda muscular depois dos 50",
@@ -682,7 +706,8 @@
         "nota": "Ligada à força e ao equilíbrio"
       }
     ],
-    "legenda": "Músculo é o seu seguro de saúde para a velhice.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Músculo é o seu seguro de saúde para a velhice.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "treino"
   },
   {
     "titulo": "Stack para o intestino preso",
@@ -709,7 +734,8 @@
         "nota": "Fibra sem água piora o problema"
       }
     ],
-    "legenda": "Intestino preso afeta humor, pele e energia.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Intestino preso afeta humor, pele e energia.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "calma"
   },
   {
     "titulo": "Stack de foco sem cafeína",
@@ -736,7 +762,8 @@
         "nota": "Energia cerebral extra"
       }
     ],
-    "legenda": "Nem todo mundo se dá bem com cafeína, e tudo bem.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Nem todo mundo se dá bem com cafeína, e tudo bem.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "foco"
   },
   {
     "titulo": "Stack da próstata depois dos 40",
@@ -763,7 +790,8 @@
         "nota": "Melhora o fluxo urinário"
       }
     ],
-    "legenda": "Depois dos 40, exame de próstata é rotina, não tabu.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Depois dos 40, exame de próstata é rotina, não tabu.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   },
   {
     "titulo": "Stack dos olhos para quem vive na tela",
@@ -790,7 +818,8 @@
         "nota": "Reduz a fadiga visual"
       }
     ],
-    "legenda": "10 horas de tela por dia têm custo para os seus olhos.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "10 horas de tela por dia têm custo para os seus olhos.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "foco"
   },
   {
     "titulo": "Stack da longevidade",
@@ -817,6 +846,7 @@
         "nota": "Participa de mais de 300 reações do corpo"
       }
     ],
-    "legenda": "Viver mais não adianta se não for viver bem.\n\nSalva esse stack e manda pra quem precisa."
+    "legenda": "Viver mais não adianta se não for viver bem.\n\nSalva esse stack e manda pra quem precisa.",
+    "musica": "saude"
   }
 ]

@@ -133,8 +133,8 @@ def render(fundo, tema_path, saida):
         filtros.append(f"[{atual}][c{i}]overlay=0:0[v{i}]")
         atual = f"v{i}"
 
-    # Áudio: música aleatória da pasta musicas/ (se houver) ou faixa silenciosa
-    musicas = sorted((ROOT / "musicas").glob("*.mp3")) if (ROOT / "musicas").exists() else []
+    # Música do humor do tema (musicas/<humor>/); sem pasta do humor, qualquer uma de musicas/
+    musicas = sorted((ROOT / "musicas" / tema.get("musica", "")).glob("*.mp3")) or sorted((ROOT / "musicas").rglob("*.mp3"))
     idx_audio = len(camadas) + 1
     if musicas:
         import random
