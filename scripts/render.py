@@ -124,8 +124,8 @@ def render(fundo, tema_path, saida):
 
     filtros = [
         f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-        f"fps=30,eq=saturation=0.8,"
-        f"drawbox=0:0:{W}:{H}:color=black@0.5:t=fill[bg]"
+        f"fps=30,eq=saturation=1.15:contrast=1.05,"
+        f"drawbox=0:0:{W}:{H}:color=black@0.4:t=fill[bg]"
     ]
     atual = "bg"
     for i, t in enumerate(inicio, start=1):
