@@ -52,4 +52,5 @@ jobs:
           git config user.name "reels-bot"
           git config user.email "reels-bot@users.noreply.github.com"
           git add estado.json
-          git commit -m "Tema publicado" && git push
+          git diff --cached --quiet || git commit -m "Tema publicado"
+          git pull --rebase && git push
