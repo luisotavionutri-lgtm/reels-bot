@@ -1,9 +1,10 @@
 name: Reel diário
 
 on:
-  schedule:
-    - cron: "0 14 * * *"
-    - cron: "0 18 * * 0,2-6"  # segunda fica com o antes e depois
+  # Agendamento desativado em 22/12/2026 a pedido do Luis. Para religar, descomente:
+  # schedule:
+  #   - cron: "0 14 * * *"
+  #   - cron: "0 18 * * 0,2-6"  # segunda fica com o antes e depois
   workflow_dispatch:        # botão "Run workflow" para rodar na hora
 
 permissions:
