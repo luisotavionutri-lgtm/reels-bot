@@ -1688,5 +1688,229 @@
     ],
     "legenda": "Você não treina pouco. Treina sem critério.\n\nQual desses é o seu?",
     "musica": "treino"
+  },
+  {
+    "titulo": "Depois de uma noite ruim",
+    "busca_video": "tired man office | man drinking coffee | morning sunlight",
+    "itens": [
+      {
+        "nome": "Luz do dia",
+        "dose": "10 min",
+        "nota": "Logo cedo, na rua ou na varanda"
+      },
+      {
+        "nome": "Treino",
+        "dose": "mais leve",
+        "nota": "Reduza a carga, não cancele"
+      },
+      {
+        "nome": "Cochilo",
+        "dose": "20 a 30 min",
+        "nota": "Antes das 15h, com despertador"
+      },
+      {
+        "nome": "Hora de deitar",
+        "dose": "a de sempre",
+        "nota": "Não estique a noite para compensar"
+      }
+    ],
+    "legenda": "Uma noite ruim acontece. O que você faz no dia seguinte decide a próxima.\n\nSalva pra próxima vez que acordar quebrado.",
+    "musica": "calma"
+  },
+  {
+    "titulo": "Jantar para dormir bem",
+    "busca_video": "family dinner table | cooking dinner | fish cooking",
+    "itens": [
+      {
+        "nome": "Horário",
+        "dose": "2 a 3h antes",
+        "nota": "De deitar, para não dormir pesado"
+      },
+      {
+        "nome": "Proteína",
+        "dose": "1 filé",
+        "nota": "Frango, peixe ou ovos"
+      },
+      {
+        "nome": "Legumes",
+        "dose": "metade",
+        "nota": "Do prato, cozidos ou assados"
+      },
+      {
+        "nome": "Álcool",
+        "dose": "deixe fora",
+        "nota": "Dá sono, mas piora a noite"
+      }
+    ],
+    "legenda": "Tem noite mal dormida que começou no prato.\n\nQue horas você janta?",
+    "musica": "calma"
+  },
+  {
+    "titulo": "4 exercícios que valem o treino",
+    "busca_video": "deadlift gym | man pull ups | barbell training",
+    "itens": [
+      {
+        "nome": "Levantamento terra",
+        "dose": "3x 6",
+        "nota": "Coluna firme, barra perto do corpo"
+      },
+      {
+        "nome": "Barra fixa ou puxada",
+        "dose": "3x 8",
+        "nota": "Peito aberto, sem balançar"
+      },
+      {
+        "nome": "Supino inclinado",
+        "dose": "3x 8",
+        "nota": "Desce controlando, sobe forte"
+      },
+      {
+        "nome": "Leg press",
+        "dose": "3x 10",
+        "nota": "Desça até onde a lombar não sai"
+      }
+    ],
+    "legenda": "Pouco tempo pede exercício grande.\n\nSalva pro próximo treino.",
+    "musica": "treino"
+  },
+  {
+    "titulo": "Gordura boa também conta",
+    "busca_video": "avocado | olive oil | almonds nuts",
+    "itens": [
+      {
+        "nome": "Azeite, 1 colher",
+        "dose": "120 kcal",
+        "nota": "De sopa. Meça, não despeje"
+      },
+      {
+        "nome": "Abacate 100g",
+        "dose": "160 kcal",
+        "nota": "Meio abacate grande passa disso"
+      },
+      {
+        "nome": "Amêndoas 30g",
+        "dose": "175 kcal",
+        "nota": "Um punhado, não o pote"
+      },
+      {
+        "nome": "Pasta de amendoim",
+        "dose": "90 kcal",
+        "nota": "Em 15g, uma colher rasa"
+      }
+    ],
+    "legenda": "É saudável. E soma do mesmo jeito.\n\nManda pra quem afoga a salada no azeite.",
+    "musica": "saude"
+  },
+  {
+    "titulo": "Cozinha com menos plástico",
+    "busca_video": "kitchen glass jar | cutting vegetables | cooking kitchen",
+    "itens": [
+      {
+        "nome": "Pote",
+        "dose": "vidro",
+        "nota": "Principalmente para esquentar"
+      },
+      {
+        "nome": "Tábua",
+        "dose": "madeira",
+        "nota": "A de plástico solta lasca no corte"
+      },
+      {
+        "nome": "Garrafa",
+        "dose": "inox",
+        "nota": "A que você usa todo dia"
+      },
+      {
+        "nome": "Comida quente",
+        "dose": "no prato",
+        "nota": "Tire da embalagem do delivery"
+      }
+    ],
+    "legenda": "Não precisa trocar a cozinha inteira. Troque o que encosta em comida quente.\n\nPor qual você começa?",
+    "musica": "saude"
+  },
+  {
+    "titulo": "Marmita que dura a semana",
+    "busca_video": "meal prep | lunch box | food container",
+    "itens": [
+      {
+        "nome": "Fora da geladeira",
+        "dose": "até 2h",
+        "nota": "Guarde assim que parar de sair vapor"
+      },
+      {
+        "nome": "Na geladeira",
+        "dose": "3 a 4 dias",
+        "nota": "Fez no domingo, come até quarta"
+      },
+      {
+        "nome": "No freezer",
+        "dose": "3 a 4 meses",
+        "nota": "O resto da semana vai direto para cá"
+      },
+      {
+        "nome": "Para esquentar",
+        "dose": "bem quente",
+        "nota": "Soltando vapor até o meio, mexa na metade"
+      }
+    ],
+    "legenda": "Marmita não é comida velha. É decisão tomada antes da fome.\n\nSalva pro próximo preparo.",
+    "musica": "saude"
+  },
+  {
+    "titulo": "Escada no lugar do elevador",
+    "busca_video": "stairs climbing | man climbing stairs | businessman walking",
+    "itens": [
+      {
+        "nome": "Semana 1",
+        "dose": "2 andares",
+        "nota": "Todo dia, no seu ritmo"
+      },
+      {
+        "nome": "Semana 2",
+        "dose": "4 andares",
+        "nota": "Pode dividir entre manhã e tarde"
+      },
+      {
+        "nome": "Semana 3",
+        "dose": "6 andares",
+        "nota": "Corrimão perto, passo firme"
+      },
+      {
+        "nome": "Semana 4",
+        "dose": "8 andares",
+        "nota": "Sem parar para mexer no celular"
+      }
+    ],
+    "legenda": "A academia mais perto de você fica do lado do elevador.\n\nEm que andar você trabalha?",
+    "musica": "treino"
+  },
+  {
+    "titulo": "Corpo firme para envelhecer bem",
+    "busca_video": "senior man exercise | man balance exercise | mature man fitness",
+    "itens": [
+      {
+        "nome": "Ficar num pé só",
+        "dose": "3x 30s",
+        "nota": "Cada perna, perto da parede"
+      },
+      {
+        "nome": "Subir no degrau",
+        "dose": "3x 10",
+        "nota": "Cada perna, sem impulso"
+      },
+      {
+        "nome": "Carregar peso",
+        "dose": "4x 30s",
+        "nota": "Um halter em cada mão, andando"
+      },
+      {
+        "nome": "Andar em linha",
+        "dose": "20 passos",
+        "nota": "Calcanhar encostando na ponta do pé"
+      }
+    ],
+    "legenda": "Força você nota no espelho. Equilíbrio, só quando falta.\n\nManda pro seu pai também.",
+    "musica": "saude"
   }
 ]
